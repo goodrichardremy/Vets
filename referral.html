@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Referral Program | Marksmen for Vets</title><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script></head>
+<body data-page="referral" class="program-page"><header class="program-header"><nav class="wrap nav"><a class="brand" href="index.html"><img src="assets/logo.webp" alt="Marksmen for Vets"></a><div class="nav-links"><a href="index.html">Home</a><a href="impact.html">Impact</a><a href="referral.html" aria-current="page">Referral Program</a><a href="support.html" >Support</a><a href="index.html#contact">Contact</a></div><a class="button small" href="admin.html">Admin Preview</a></nav></header>
+<main class="wrap program-main">
+<div class="program-intro"><span class="eyebrow">Marksmen for Vets · Community support</span><h1>Referral Program</h1><p>Nominate a veteran or service member who could use help connecting with community resources.</p></div>
+<div class="referral-stack">
+  <section class="panel" aria-labelledby="requirements"><h2 id="requirements">Referral requirements</h2>
+    <ol class="program-checklist">
+      <li>The nominee must be an honorably discharged veteran or currently serving. Staff may request proof of service during follow-up.</li>
+      <li>The nominee must be experiencing financial hardship.</li>
+      <li>You must know the nominee personally.</li>
+      <li>Get the nominee's permission to share their contact information.</li>
+      <li>No other firearms.</li>
+    </ol>
+  </section>
+  <section class="panel"><h2>Nominate a veteran</h2><p class="hint">Preview only. Use fictional contact details. Saved nominations stay in this browser.</p>
+  <form id="referral-form">
+    <fieldset><legend>Nominator information</legend><div class="fields">
+      <label>First name<input name="firstName" autocomplete="given-name" required maxlength="50"></label>
+      <label>Last name<input name="lastName" autocomplete="family-name" required maxlength="50"></label>
+      <label class="field-wide">Physical address<input name="address" autocomplete="street-address" required maxlength="200"></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required maxlength="120"></label>
+      <label>Phone number<input type="tel" name="phone" autocomplete="tel" required maxlength="30"></label>
+      <label class="field-wide">Relationship to nominee<input name="relationship" placeholder="For example, former coworker" required maxlength="100"></label>
+    </div></fieldset>
+    <fieldset><legend>Nominee information</legend><div class="fields">
+      <label class="field-wide">Nominee full name<input name="nominee" required maxlength="100" autocomplete="off"></label>
+      <label class="field-wide">Nominee physical address<input name="nomineeAddress" required maxlength="200" autocomplete="off"></label>
+      <label>Nominee email<input type="email" name="nomineeEmail" required maxlength="120" autocomplete="off"></label>
+      <label>Nominee phone number<input type="tel" name="nomineePhone" required maxlength="30" autocomplete="off"></label>
+    </div></fieldset>
+    <label>Why do you nominate this veteran?<textarea name="need" required maxlength="1000" rows="4"></textarea></label>
+    <label class="check"><input type="checkbox" name="confirmed" value="yes" required> I confirm the requirements above and have the nominee’s permission to share these details.</label>
+    <button class="button" type="submit">Save nomination for review</button><p role="status" id="referral-status"></p>
+  </form></section>
+</div></main><footer id="site-footer"></footer></body></html>
