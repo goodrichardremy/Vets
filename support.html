@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Donations | Marksmen for Vets</title><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script></head>
+<body data-page="support" class="program-page"><header class="program-header"><nav class="wrap nav"><a class="brand" href="index.html"><img src="assets/logo.webp" alt="Marksmen for Vets"></a><div class="nav-links"><a href="index.html">Home</a><a href="impact.html">Impact</a><a href="referral.html" >Referral Program</a><a href="support.html" aria-current="page">Support</a><a href="index.html#contact">Contact</a></div><a class="button small" href="admin.html">Admin Preview</a></nav></header>
+<main class="wrap program-main">
+<div class="program-intro"><span class="eyebrow">Marksmen for Vets · Community support</span><h1>Donations</h1><p>Contribute by donating weapons, parts or support through an external payment provider.</p></div>
+<div class="program-grid support-grid">
+ <section class="panel"><h2>Offer Weapons, or Weapon Parts </h2>
+ <p class="hint">Preview only. Use fictional details. Saved offers stay in this browser.</p>
+ <form id="supplies-form">
+ <div class="fields"><label>Your name<input name="name" autocomplete="name" required maxlength="100"></label><label>Organization (optional)<input name="organization" autocomplete="organization" maxlength="100"></label></div>
+ 
+ <label>Describe the weapon or parts<textarea name="description" rows="3" maxlength="500" required placeholder="Parts, Conditions, or other details"></textarea></label>
+ <label>How can you provide them?<select name="handoff" required><option value="">Choose a handoff</option><option>Drop off</option><option>Request pickup</option></select></label>
+ <fieldset><legend>Preferred contact method</legend><div class="fields">
+ <label>Contact method<select name="contactMethod" required><option>Email</option><option>Phone</option><option>Text</option></select></label>
+ <label id="offer-email">Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+ <label id="offer-phone" hidden>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="30" disabled></label>
+ </div></fieldset>
+ <button class="button" type="submit">Save supply offer</button><p role="status" id="supplies-status"></p></form></section>
+ <section class="panel"><h2>Donate funds</h2><p>Use a published payment option for donations. Payments are handled by the provider.</p><div id="payment-options" class="program-payments"></div></section>
+</div></main><footer id="site-footer"></footer></body></html>
